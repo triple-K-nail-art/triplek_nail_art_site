@@ -148,15 +148,27 @@
         <div class="booking" id="booking">
           <span class="badge">Book Now</span>
           <h2>Book an Appointment</h2>
-          <p>Fill out the form below and we’ll contact you to confirm your appointment.</p>
-          <form class="booking-form" action="https://formspree.io/f/mgvlqbqq" method="POST">
-            <input type="text" name="name" placeholder="Your Full Name" required>
-            <input type="email" name="_replyto" placeholder="Your Email">
-            <input type="tel" name="phone" placeholder="Your Cell Number" required pattern="[0-9]{10,}">
-            <input type="date" name="date" required>
-            <textarea name="message" placeholder="What service would you like to book?" required></textarea>
-            <button type="submit" class="btn">Send Request</button>
-          </form>
+          <p>Choose an available time below. Once booked, that time is no longer available to other clients.</p>
+          <div class="booking-calendar">
+            <iframe
+              src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0ZKSO8AiXKxzhG2fnnhl455iI7YAUB1BTANzeucT0KY3Mme8ZYbwLTYLUpzlAdgKUQTpIailiw?gv=true"
+              title="Choose an available appointment time"
+              width="100%"
+              height="600"
+              frameborder="0"
+              loading="lazy"></iframe>
+          </div>
+          <details class="booking-fallback">
+            <summary>Need help booking or have a special request?</summary>
+            <form class="booking-form" action="https://formspree.io/f/mgvlqbqq" method="POST">
+              <input type="text" name="name" placeholder="Your Full Name" required>
+              <input type="email" name="_replyto" placeholder="Your Email">
+              <input type="tel" name="phone" placeholder="Your Cell Number" required pattern="[0-9]{10,}">
+              <input type="date" name="date" required>
+              <textarea name="message" placeholder="What service would you like to book?" required></textarea>
+              <button type="submit" class="btn">Send Request</button>
+            </form>
+          </details>
         </div>
       </div>
     </section>

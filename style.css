@@ -651,6 +651,31 @@ section {
   border: 1px solid rgba(243, 188, 209, 0.6);
 }
 
+.booking-calendar {
+  margin-top: 18px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.booking-calendar iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+.booking-fallback {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(214, 92, 138, 0.2);
+}
+
+.booking-fallback summary {
+  color: var(--pink-900);
+  font-weight: 600;
+  cursor: pointer;
+}
+
 .booking-form {
   display: grid;
   gap: 14px;
